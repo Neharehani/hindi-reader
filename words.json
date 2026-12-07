@@ -1,0 +1,73 @@
+[
+  { "week": 1, "day": 1, "topic": "2-Letter Words (No Matra)", "hindi": "घर", "syllables": ["घ", "र"], "english": "Ghar", "meaning": "House", "emoji": "🏠" },
+  { "week": 1, "day": 2, "topic": "2-Letter Words (No Matra)", "hindi": "जल", "syllables": ["ज", "ल"], "english": "Jal", "meaning": "Water", "emoji": "💧" },
+  { "week": 1, "day": 3, "topic": "2-Letter Words (No Matra)", "hindi": "फल", "syllables": ["फ", "ल"], "english": "Phal", "meaning": "Fruit", "emoji": "🍎" },
+  { "week": 1, "day": 4, "topic": "2-Letter Words (No Matra)", "hindi": "बस", "syllables": ["ब", "स"], "english": "Bus", "meaning": "Bus", "emoji": "🚌" },
+  { "week": 1, "day": 5, "topic": "2-Letter Words (No Matra)", "hindi": "नल", "syllables": ["न", "ल"], "english": "Nal", "meaning": "Water Tap", "emoji": "🚰" },
+
+  { "week": 2, "day": 1, "topic": "3-Letter Words (No Matra)", "hindi": "कमल", "syllables": ["क", "म", "ल"], "english": "Kamal", "meaning": "Lotus", "emoji": "🪷" },
+  { "week": 2, "day": 2, "topic": "3-Letter Words (No Matra)", "hindi": "महल", "syllables": ["म", "ह", "ल"], "english": "Mahal", "meaning": "Palace", "emoji": "🏰" },
+  { "week": 2, "day": 3, "topic": "3-Letter Words (No Matra)", "hindi": "सड़क", "syllables": ["स", "ड़", "क"], "english": "Sadak", "meaning": "Road", "emoji": "🛣️" },
+  { "week": 2, "day": 4, "topic": "3-Letter Words (No Matra)", "hindi": "मगर", "syllables": ["म", "ग", "र"], "english": "Magar", "meaning": "Crocodile", "emoji": "🐊" },
+  { "week": 2, "day": 5, "topic": "3-Letter Words (No Matra)", "hindi": "बटन", "syllables": ["ब", "ट", "न"], "english": "Button", "meaning": "Button", "emoji": "🔘" },
+
+  { "week": 3, "day": 1, "topic": "4-Letter Words (No Matra)", "hindi": "अदरक", "syllables": ["अ", "द", "र", "क"], "english": "Adrak", "meaning": "Ginger", "emoji": "🫚" },
+  { "week": 3, "day": 2, "topic": "4-Letter Words (No Matra)", "hindi": "बर्तन", "syllables": ["ब", "र", "त", "न"], "english": "Bartan", "meaning": "Utensils", "emoji": "🥣" },
+  { "week": 3, "day": 3, "topic": "4-Letter Words (No Matra)", "hindi": "शरबत", "syllables": ["श", "र", "ब", "त"], "english": "Sharbat", "meaning": "Sweet Drink", "emoji": "🥤" },
+  { "week": 3, "day": 4, "topic": "4-Letter Words (No Matra)", "hindi": "अजगर", "syllables": ["अ", "ज", "ग", "र"], "english": "Ajgar", "meaning": "Python", "emoji": "🐍" },
+  { "week": 3, "day": 5, "topic": "4-Letter Words (No Matra)", "hindi": "कसरत", "syllables": ["क", "स", "र", "त"], "english": "Kasrat", "meaning": "Exercise", "emoji": "🤸" },
+
+  { "week": 4, "day": 1, "topic": "Aa Matra ( ा )", "hindi": "आम", "syllables": ["आ", "म"], "english": "Aam", "meaning": "Mango", "emoji": "🥭" },
+  { "week": 4, "day": 2, "topic": "Aa Matra ( ा )", "hindi": "कान", "syllables": ["का", "न"], "english": "Kaan", "meaning": "Ear", "emoji": "👂" },
+  { "week": 4, "day": 3, "topic": "Aa Matra ( ा )", "hindi": "नाक", "syllables": ["ना", "क"], "english": "Naak", "meaning": "Nose", "emoji": "👃" },
+  { "week": 4, "day": 4, "topic": "Aa Matra ( ा )", "hindi": "तारा", "syllables": ["ता", "रा"], "english": "Taara", "meaning": "Star", "emoji": "⭐" },
+  { "week": 4, "day": 5, "topic": "Aa Matra ( ा )", "hindi": "बादल", "syllables": ["बा", "द", "ल"], "english": "Baadal", "meaning": "Cloud", "emoji": "☁️" },
+
+  { "week": 5, "day": 1, "topic": "Chhoti i Matra ( ि )", "hindi": "दिन", "syllables": ["दि", "न"], "english": "Din", "meaning": "Day", "emoji": "☀️" },
+  { "week": 5, "day": 2, "topic": "Chhoti i Matra ( ि )", "hindi": "किताब", "syllables": ["कि", "ता", "ब"], "english": "Kitaab", "meaning": "Book", "emoji": "📖" },
+  { "week": 5, "day": 3, "topic": "Chhoti i Matra ( ि )", "hindi": "चिड़िया", "syllables": ["चि", "ड़ि", "या"], "english": "Chidiya", "meaning": "Bird", "emoji": "🐦" },
+  { "week": 5, "day": 4, "topic": "Chhoti i Matra ( ि )", "hindi": "गिलास", "syllables": ["गि", "ला", "स"], "english": "Gilaas", "meaning": "Glass", "emoji": "🥛" },
+  { "week": 5, "day": 5, "topic": "Chhoti i Matra ( ि )", "hindi": "हिरण", "syllables": ["हि", "र", "ण"], "english": "Hiran", "meaning": "Deer", "emoji": "🦌" },
+
+  { "week": 6, "day": 1, "topic": "Badi ee Matra ( ी )", "hindi": "हाथी", "syllables": ["हा", "थी"], "english": "Haathi", "meaning": "Elephant", "emoji": "🐘" },
+  { "week": 6, "day": 2, "topic": "Badi ee Matra ( ी )", "hindi": "मछली", "syllables": ["म", "छ", "ली"], "english": "Machhli", "meaning": "Fish", "emoji": "🐟" },
+  { "week": 6, "day": 3, "topic": "Badi ee Matra ( ी )", "hindi": "पानी", "syllables": ["पा", "नी"], "english": "Paani", "meaning": "Water", "emoji": "💦" },
+  { "week": 6, "day": 4, "topic": "Badi ee Matra ( ी )", "hindi": "दीदी", "syllables": ["दी", "दी"], "english": "Didi", "meaning": "Elder Sister", "emoji": "👧" },
+  { "week": 6, "day": 5, "topic": "Badi ee Matra ( ी )", "hindi": "खीर", "syllables": ["खी", "र"], "english": "Kheer", "meaning": "Rice Pudding", "emoji": "🍚" },
+
+  { "week": 7, "day": 1, "topic": "Chhota u Matra ( ु )", "hindi": "गुलाब", "syllables": ["गु", "ला", "ब"], "english": "Gulaab", "meaning": "Rose", "emoji": "🌹" },
+  { "week": 7, "day": 2, "topic": "Chhota u Matra ( ु )", "hindi": "कछुआ", "syllables": ["क", "छु", "आ"], "english": "Kachhua", "meaning": "Turtle", "emoji": "🐢" },
+  { "week": 7, "day": 3, "topic": "Chhota u Matra ( ु )", "hindi": "साबुन", "syllables": ["सा", "बु", "न"], "english": "Saabun", "meaning": "Soap", "emoji": "🧼" },
+  { "week": 7, "day": 4, "topic": "Chhota u Matra ( ु )", "hindi": "बुलबुल", "syllables": ["बु", "ल", "बु", "ल"], "english": "Bulbul", "meaning": "Nightingale", "emoji": "🐦‍⬛" },
+  { "week": 7, "day": 5, "topic": "Chhota u Matra ( ु )", "hindi": "सुबह", "syllables": ["सु", "ब", "ह"], "english": "Subah", "meaning": "Morning", "emoji": "🌅" },
+
+  { "week": 8, "day": 1, "topic": "Bada oo Matra ( ू )", "hindi": "फूल", "syllables": ["फू", "ल"], "english": "Phool", "meaning": "Flower", "emoji": "🌸" },
+  { "week": 8, "day": 2, "topic": "Bada oo Matra ( ू )", "hindi": "सूरज", "syllables": ["सू", "र", "ज"], "english": "Sooraj", "meaning": "Sun", "emoji": "🌞" },
+  { "week": 8, "day": 3, "topic": "Bada oo Matra ( ू )", "hindi": "भालू", "syllables": ["भा", "लू"], "english": "Bhaaloo", "meaning": "Bear", "emoji": "🐻" },
+  { "week": 8, "day": 4, "topic": "Bada oo Matra ( ू )", "hindi": "आलू", "syllables": ["आ", "लू"], "english": "Aaloo", "meaning": "Potato", "emoji": "🥔" },
+  { "week": 8, "day": 5, "topic": "Bada oo Matra ( ू )", "hindi": "जूता", "syllables": ["जू", "ता"], "english": "Joota", "meaning": "Shoe", "emoji": "👟" },
+
+  { "week": 9, "day": 1, "topic": "Ae Matra ( े )", "hindi": "सेब", "syllables": ["से", "ब"], "english": "Seb", "meaning": "Apple", "emoji": "🍏" },
+  { "week": 9, "day": 2, "topic": "Ae Matra ( े )", "hindi": "केला", "syllables": ["के", "ला"], "english": "Kela", "meaning": "Banana", "emoji": "🍌" },
+  { "week": 9, "day": 3, "topic": "Ae Matra ( े )", "hindi": "शेर", "syllables": ["शे", "र"], "english": "Sher", "meaning": "Lion", "emoji": "🦁" },
+  { "week": 9, "day": 4, "topic": "Ae Matra ( े )", "hindi": "पेड़", "syllables": ["पे", "ड़"], "english": "Ped", "meaning": "Tree", "emoji": "🌳" },
+  { "week": 9, "day": 5, "topic": "Ae Matra ( े )", "hindi": "रेल", "syllables": ["रे", "ल"], "english": "Rail", "meaning": "Train", "emoji": "🚂" },
+
+  { "week": 10, "day": 1, "topic": "Ai Matra ( ै )", "hindi": "पैर", "syllables": ["पै", "र"], "english": "Pair", "meaning": "Foot", "emoji": "🦶" },
+  { "week": 10, "day": 2, "topic": "Ai Matra ( ै )", "hindi": "थैला", "syllables": ["थै", "ला"], "english": "Thaila", "meaning": "Bag", "emoji": "🛍️" },
+  { "week": 10, "day": 3, "topic": "Ai Matra ( ै )", "hindi": "पैसा", "syllables": ["पै", "सा"], "english": "Paisa", "meaning": "Money", "emoji": "🪙" },
+  { "week": 10, "day": 4, "topic": "Ai Matra ( ै )", "hindi": "मैना", "syllables": ["मै", "ना"], "english": "Maina", "meaning": "Myna Bird", "emoji": "🕊️" },
+  { "week": 10, "day": 5, "topic": "Ai Matra ( ै )", "hindi": "तैरना", "syllables": ["तै", "र", "ना"], "english": "Tairna", "meaning": "Swimming", "emoji": "🏊" },
+
+  { "week": 11, "day": 1, "topic": "O & Au Matra ( ो / ौ )", "hindi": "मोर", "syllables": ["मो", "र"], "english": "Mor", "meaning": "Peacock", "emoji": "🦚" },
+  { "week": 11, "day": 2, "topic": "O & Au Matra ( ो / ौ )", "hindi": "तोता", "syllables": ["तो", "ता"], "english": "Tota", "meaning": "Parrot", "emoji": "🦜" },
+  { "week": 11, "day": 3, "topic": "O & Au Matra ( ो / ौ )", "hindi": "घोड़ा", "syllables": ["घो", "ड़ा"], "english": "Ghoda", "meaning": "Horse", "emoji": "🐎" },
+  { "week": 11, "day": 4, "topic": "O & Au Matra ( ो / ौ )", "hindi": "नौका", "syllables": ["नौ", "का"], "english": "Nauka", "meaning": "Boat", "emoji": "⛵" },
+  { "week": 11, "day": 5, "topic": "O & Au Matra ( ो / ौ )", "hindi": "खिलौना", "syllables": ["खि", "लौ", "ना"], "english": "Khilauna", "meaning": "Toy", "emoji": "🧸" },
+
+  { "week": 12, "day": 1, "topic": "Bindu & Conjuncts", "hindi": "चाँद", "syllables": ["चाँ", "द"], "english": "Chaand", "meaning": "Moon", "emoji": "🌙" },
+  { "week": 12, "day": 2, "topic": "Bindu & Conjuncts", "hindi": "पतंग", "syllables": ["प", "तं", "ग"], "english": "Patang", "meaning": "Kite", "emoji": "🪁" },
+  { "week": 12, "day": 3, "topic": "Bindu & Conjuncts", "hindi": "बंदर", "syllables": ["बं", "द", "र"], "english": "Bandar", "meaning": "Monkey", "emoji": "🐒" },
+  { "week": 12, "day": 4, "topic": "Bindu & Conjuncts", "hindi": "बिल्ली", "syllables": ["बि", "ल्ली"], "english": "Billi", "meaning": "Cat", "emoji": "🐱" },
+  { "week": 12, "day": 5, "topic": "Bindu & Conjuncts", "hindi": "दोस्त", "syllables": ["दो", "स्त"], "english": "Dost", "meaning": "Friend", "emoji": "🤝" }
+]
